@@ -1,0 +1,2 @@
+D:\MyPos\obj\Debug\MyPOS.vbprojAssemblyReference.cache
+D:\MyPos\obj\Debug\MyPOS.vbproj.CoreCompileInputs.cache
